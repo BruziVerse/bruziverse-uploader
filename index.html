@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BruziVerse Uploader: schedule YouTube, Shorts, Reels from a folder</title>
-<meta name="description" content="A Windows app that schedules your YouTube videos, Shorts, Instagram Reels and Facebook Page Reels by itself. Put videos in a folder, pick the days, done. ₹399 once, no subscription.">
+<meta name="description" content="A Windows app that schedules your YouTube videos, Shorts, Instagram Reels and Facebook Page Reels by itself. Put videos in a folder, pick the days, done. ₹199 once, no subscription.">
 <meta property="og:title" content="BruziVerse Uploader">
-<meta property="og:description" content="Drop your videos in a folder. They get scheduled on YouTube, Instagram and Facebook by themselves. ₹399 once.">
+<meta property="og:description" content="Drop your videos in a folder. They get scheduled on YouTube, Instagram and Facebook by themselves. ₹199 once.">
 <meta property="og:image" content="assets/app.png">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="assets/logo.png">
@@ -103,6 +103,9 @@ code { font: 14px ui-monospace, Consolas, monospace; background: var(--surface-2
 .price .main { border: 1px solid transparent; background: linear-gradient(var(--surface), var(--surface)) padding-box, var(--grad) border-box; padding: 34px; }
 .amount { font: 700 64px/1 "Space Grotesk"; margin: 10px 0 6px; }
 .amount small { font-size: 18px; color: var(--muted); font-family: Inter; font-weight: 600; }
+.amount s { font-size: 34px; color: var(--muted); font-weight: 600; margin-right: 6px; }
+.pill s { color: var(--muted); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .price ul { list-style: none; padding: 0; margin: 22px 0 28px; display: grid; gap: 10px; }
 .price li { display: flex; gap: 10px; }
 .price li::before { content: "✓"; color: var(--ok); font-weight: 800; }
@@ -149,18 +152,18 @@ footer .wrap { display: flex; gap: 16px; justify-content: space-between; flex-wr
       <a href="#how">How it works</a>
       <a href="#features">Features</a>
       <a href="#faq">FAQ</a>
-      <a class="btn sm primary buy" href="#price">Buy ₹399</a>
+      <a class="btn sm primary buy" href="#price">Buy ₹199</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
   <div class="hero wrap">
-    <span class="pill">Windows app · one-time ₹399 · no subscription</span>
+    <span class="pill"><span>Windows app · one-time <s><span class="sr">Usual price </span>₹399</s> <b>₹199</b> · no subscription</span></span>
     <h1>Drop videos in a folder. <span class="grad">They schedule themselves.</span></h1>
     <p class="lead">BruziVerse Uploader puts your YouTube videos, Shorts, Instagram Reels and Facebook Page Reels on a schedule by itself: titles, hashtags, thumbnails and times included. You keep making videos; it does the uploading.</p>
     <div class="cta">
-      <a class="btn primary buy" href="#price">Get it for ₹399</a>
+      <a class="btn primary buy" href="#price">Get it for ₹199</a>
       <a class="btn" href="#how">See how it works</a>
     </div>
     <p class="fine">Pay once on Gumroad · licence key by email · works on 3 PCs</p>
@@ -237,7 +240,7 @@ footer .wrap { display: flex; gap: 16px; justify-content: space-between; flex-wr
       <div class="price">
         <div class="card main">
           <h3 style="font-size:20px">BruziVerse Uploader</h3>
-          <p class="amount">₹399 <small>one time</small></p>
+          <p class="amount"><s><span class="sr">Usual price </span>₹399</s> ₹199 <small>one time</small></p>
           <p style="color:var(--muted)">No subscription, no monthly fee.</p>
           <ul>
             <li>The full Windows app</li>
